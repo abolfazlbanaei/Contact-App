@@ -1,0 +1,86 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  margin-bottom: 2rem;
+}
+
+.searchBar {
+  flex-grow: 1;
+  margin-left: 2rem;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #DCE4E8;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  text-align: right;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(5, 102, 141, 0.1);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.button {
+  padding: 12px 20px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.addButton {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.addButton:hover {
+  background-color: #008f80;
+}
+
+.bulkDeleteButton {
+  background-color: #ADB5BD;
+  color: white;
+}
+
+.bulkDeleteButton.active {
+  background-color: var(--danger-color);
+}
+
+.bulkDeleteButton.active:hover {
+  background-color: #C9403B;
+}
+
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  .searchBar {
+    width: 100%;
+    margin-left: 0;
+    order: 1;
+  }
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+    order: 2;
+  }
+  .button {
+    flex: 1;
+  }
+}

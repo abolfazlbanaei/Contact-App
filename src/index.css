@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+:root {
+  --primary-color: #05668d;
+  --accent-color: #00a896;
+  --success-color: #66bb6a;
+  --danger-color: #d9534f;
+  --warning-color: #fcd12a;
+  --light-bg: #f4f7f9;
+  --card-bg: white;
+  --dark-text: #2c3e50;
+  --box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  --hover-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  --border-radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Vazirmatn", sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+  line-height: 1.6;
+  direction: rtl;
+}
+
+button {
+  cursor: pointer;
+  padding: 12px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+button:disabled {
+  background-color: #bdc3c7 !important;
+  opacity: 1 !important;
+  transform: none !important;
+  cursor: not-allowed;
+  box-shadow: none !important;
+}

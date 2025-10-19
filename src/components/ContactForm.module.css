@@ -1,0 +1,121 @@
+.formContainer {
+  background-color: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-bottom: 2rem;
+  border-right: 5px solid var(--primary-color);
+  animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.formTitle {
+  font-size: 2rem;
+  margin-bottom: 1.8rem;
+  color: var(--dark-text);
+  border-bottom: 1px dashed #E0E0E0;
+  padding-bottom: 0.8rem;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.8rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  color: var(--dark-text);
+}
+
+.input {
+  padding: 12px;
+  border: 1px solid #DCE4E8;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #FAFAFA;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(0, 168, 150, 0.2);
+  background-color: white;
+}
+
+.inputError {
+  border-color: var(--danger-color);
+}
+
+.errorText {
+  color: var(--danger-color);
+  font-size: 0.9rem;
+  margin-top: 5px;
+  font-weight: 500;
+  background-color: #FEEFEF;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.submitButton {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.submitButton:hover {
+  background-color: #008f80;
+}
+
+.cancelButton {
+  background-color: #7F8C8D;
+  color: white;
+}
+
+.cancelButton:hover {
+  background-color: #6C7A7C;
+}
+
+@media (max-width: 768px) {
+  .form {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  .formContainer {
+    padding: 1.5rem;
+  }
+  .formTitle {
+    font-size: 1.5rem;
+  }
+  .actions {
+    justify-content: space-between;
+  }
+  .actions button {
+    flex-grow: 1;
+  }
+}

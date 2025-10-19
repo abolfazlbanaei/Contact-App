@@ -1,0 +1,134 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 12px;
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+  border-right: 5px solid transparent;
+  border-left: 1px solid #e0e0e0;
+}
+
+.item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--hover-shadow);
+}
+
+.selected {
+  background-color: #e6f7ff;
+  border-right-color: var(--primary-color);
+  border-left: none;
+}
+
+.checkboxContainer {
+  margin-left: 1.5rem;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--primary-color);
+  transform: scale(1.1);
+}
+
+.info {
+  flex-grow: 1;
+  text-align: right;
+  min-width: 0;
+}
+
+.name {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--dark-text);
+  margin-bottom: 5px;
+}
+
+.details {
+  font-size: 0.95rem;
+  color: #7f8c8d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  direction: ltr;
+  text-align: left;
+}
+.details > span {
+  direction: rtl;
+}
+
+.email {
+  margin-right: 15px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-right: 1rem;
+}
+
+.button {
+  padding: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.editButton {
+  background-color: var(--warning-color);
+  color: var(--dark-text);
+}
+
+.editButton:hover {
+  background-color: #f8b300;
+}
+
+.deleteButton {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.deleteButton:hover {
+  background-color: #c9403b;
+}
+
+@media (max-width: 600px) {
+  .item {
+    flex-wrap: wrap;
+    padding: 1rem;
+    border-right-width: 3px;
+  }
+  .checkboxContainer {
+    margin-left: 1rem;
+    order: 1;
+  }
+  .info {
+    flex-basis: calc(100% - 40px);
+    order: 2;
+    margin-bottom: 10px;
+  }
+  .actions {
+    margin-right: 0;
+    margin-top: 5px;
+    width: 100%;
+    justify-content: space-around;
+    order: 3;
+  }
+  .button {
+    width: 45%;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,23 @@
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.emptyMessage {
+  text-align: center;
+  padding: 3rem 2rem;
+  margin-top: 2rem;
+  border: 2px dashed #BCCFD8;
+  border-radius: var(--border-radius);
+  color: #7F8C8D;
+  background-color: #EBF2F6;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.emptyMessage:hover {
+  border-color: var(--primary-color);
+  background-color: #E0E7EB;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
